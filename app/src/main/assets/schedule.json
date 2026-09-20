@@ -1,0 +1,14 @@
+{
+  "anchorMonday": "2026-09-07",
+  "totalWeeks": 16,
+  "note": "示例课表：把你的真实课表整理后替换本文件（可直接用 AI 帮你生成，见 docs/ai-schedule-prompt.md）",
+  "classes": [
+    {"title": "高等数学", "dow": 1, "periods": "1-2节", "start": "08:00", "end": "09:40", "loc": "教学楼A-101", "weeks": "1-16"},
+    {"title": "线性代数", "dow": 1, "periods": "3-4节", "start": "10:00", "end": "11:40", "loc": "教学楼A-203", "weeks": "1-8"},
+    {"title": "大学英语", "dow": 2, "periods": "1-2节", "start": "08:00", "end": "09:40", "loc": "外语楼-305", "weeks": "1-16"},
+    {"title": "数据结构", "dow": 3, "periods": "5-6节", "start": "14:00", "end": "15:40", "loc": "计算机楼-401", "weeks": "1-12"},
+    {"title": "体育课", "dow": 4, "periods": "7-8节", "start": "16:00", "end": "17:40", "loc": "田径场", "weeks": "1-16"},
+    {"title": "高等数学习题课", "dow": 5, "periods": "3-4节", "start": "10:00", "end": "11:40", "loc": "教学楼A-101", "weeks": "双周"},
+    {"title": "创新创业导论", "dow": 6, "periods": "1-2节", "start": "08:00", "end": "09:40", "loc": "综合楼报告厅", "weeks": "9-16"}
+  ]
+}
