@@ -45,7 +45,7 @@ Android/data/com.zhuangze.classreminder/files/
 | `totalWeeks` | 学期总周数 |
 | `dow` | 1=周一 … 7=周日 |
 | `start` / `end` | 上课/下课时间 `HH:mm` |
-| `weeks` | 生效周：`1-16`、`2-6,9-15`、`3`、`全周`、`单周`、`双周` 可混用 |
+| `weeks` | 生效周：`1-16`、`2-6,9-15` 或 `3`；数字和范围可以用英文逗号组合，`全周`、`单周`、`双周` 需单独填写 |
 
 ## config.json 格式
 
@@ -67,16 +67,31 @@ Android/data/com.zhuangze.classreminder/files/
 | `horizonDays` | 向后自动排程的天数（1–60） |
 | `fallbackWindowMinutes` | 系统拒绝精确闹钟时，窗口闹钟允许的最大偏差 |
 
-修改后用文件校验工具自查：`python3 tools/validate_schedule.py your-schedule.json`
+修改后可在仓库根目录用 Python 3 校验，第二个文件可省略：
+
+```bash
+python3 tools/validate_schedule.py schedule.json config.json
+```
+
+Windows 如已安装 Python Launcher，可用 `py -3` 替代 `python3`。
 
 ## 从源码构建
 
-JDK 17+、Android SDK（platform 36、build-tools 36.0.0）：
+需要 JDK 17 和 Android SDK（Android SDK Platform 36、Build-Tools 36.0.0）。如果 Gradle 找不到 SDK，就将 [local.properties.example](local.properties.example) 复制为 `local.properties`，并把 `sdk.dir` 改成当前机器的 SDK 路径。
+
+在仓库根目录构建：
 
 ```bash
+# macOS / Linux
 ./gradlew :app:assembleDebug
-# 产物 app/build/outputs/apk/debug/app-debug.apk
 ```
+
+```powershell
+# Windows
+.\gradlew.bat :app:assembleDebug
+```
+
+两个命令的产物均为 `app/build/outputs/apk/debug/app-debug.apk`。
 
 ## 隐私说明
 
